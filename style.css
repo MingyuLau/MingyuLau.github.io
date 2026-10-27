@@ -105,11 +105,11 @@ h1 {
   vertical-align: -0.18em;
 }
 
-/* Keep the complete symbol and bilingual wordmark small, proportional and uncropped. */
+/* Match the text height while preserving the complete mark and its proportions. */
 #intro-text .bio-institution-logo-full {
-  width: 2.75em;
-  height: auto;
-  vertical-align: -0.45em;
+  width: auto;
+  height: 1em;
+  vertical-align: -0.12em;
 }
 
 #intro-image {

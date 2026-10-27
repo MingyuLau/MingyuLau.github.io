@@ -8,7 +8,7 @@ The images identify the institutions in the Experience section; they do not impl
 | `bytedance-symbol.png` | Symbol-only crop of `bytedance-seed.png`, without the wordmark, for the inline biography logo; 140 × 140 transparent PNG |
 | `zhejiang.png` | Zhejiang University emblem from the same reference: https://henry123-boy.github.io/images/zju.png |
 | `shanghai-ai.png` | Shanghai AI Laboratory official sharing logo: https://www.shlab.org.cn/static/asset/img/share-logo.png |
-| `shanghai-ai-full.png` | Complete official sharing logo from https://www.shlab.org.cn/static/asset/img/share-logo.png; 672 × 390 transparent PNG, including symbol and both wordmarks, used in Formal Bio at a proportional 44px width |
+| `shanghai-ai-full.png` | Complete official sharing logo from https://www.shlab.org.cn/static/asset/img/share-logo.png; 672 × 390 transparent PNG, including symbol and both wordmarks, used in Formal Bio at text height (`1em`, normally 16px) with proportional automatic width |
 | `shanghai-ai-symbol.png` | Symbol-only crop of `shanghai-ai.png`, without Chinese or English lettering, retained as an earlier asset; 192 × 71 PNG, no longer used in Formal Bio |
 | `sjtu.png` | Existing homepage asset `../SJTU_logo.png` |
 | `sjtu-blue.png` | User-requested blue (`#0056A6`) display variant derived from `sjtu.png`; not an official color-variant claim |
