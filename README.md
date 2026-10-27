@@ -9,11 +9,18 @@ The Research section groups publications by their primary contribution, with eac
 - **Generative Models & World Models:** image/video generation, diffusion-based perception, and world modeling.
 - **Reinforcement Learning:** reinforcement-learning post-training, including multimodal reasoning and VLA fine-tuning.
 
-The October 2026 catalog includes the 32 entries on the author's Google Scholar profile plus the public PerturBot preprint/repository. Publication venues follow the profile; paper metadata and links are checked against arXiv, official proceedings, or project pages. PerturBot is labeled as an arXiv preprint with verified identifier [2610.04616](https://arxiv.org/abs/2610.04616), without a conference acceptance claim.
+The October 27, 2026 catalog includes 35 publications, checked against the author's current Google Scholar profile and primary sources. Publication venues follow the profile; paper metadata and links are checked against arXiv, official proceedings, or project pages. PerturBot is labeled as an arXiv preprint with verified identifier [2610.04616](https://arxiv.org/abs/2610.04616), without a conference acceptance claim.
 
 Entries remain static HTML in `index.html`. To add a paper, copy a `.publication-entry` into the appropriate group, give it a unique `id`, one `research-*` class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Within each group, Mingyu Liu's first/co-first-author papers come first; other papers follow in ascending order of his position in the complete author list. Within the first/co-first group or the same author position, use publication year and date, newest first. VideoAfford marks Hanqing Wang and Mingyu Liu as equal contributors, as confirmed by the author.
 
 Each entry displays **Webpage · Code · PDF**. Preserve verified project/code URLs; when either is unavailable, point that label to the paper's PDF and mark the fallback in its tooltip and `data-link-fallback` attribute. PerturBot's title and thumbnail open its arXiv abstract; Webpage falls back to the public paper PDF, Code opens the repository, and PDF links directly to arXiv. Do not invent a URL or publish a private draft as a substitute. Use local thumbnails with intrinsic `width`, `height`, and descriptive `alt` text. Category counts are computed from entries; section and category selections are remembered separately when browser storage is available.
+
+### October 27 additions
+
+- **TTT-Sparse** — Foundation Model; EMNLP 2026. Title, all eight authors, equal-contribution marks for the first two authors, and venue were checked against [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1575/) and its proceedings PDF. Mingyu Liu is the sixth author, not a lead author. No dedicated project page or official code repository was verified, so Webpage and Code retain the documented PDF fallback. The local `images/ttt-sparse.webp` thumbnail is Figure 1 from page 1 of the proceedings PDF.
+- **StreamingSwap** — Generative Models & World Models; arXiv preprint, 2026. The full title and all eleven authors were checked against [arXiv:2610.26681](https://arxiv.org/abs/2610.26681) and the [official project](https://aim-uofa.github.io/StreamingSwap/). Mingyu Liu is the seventh author; only the first two authors are marked equal contributors. Webpage, Code and PDF use verified public destinations. `images/streamingswap.webp` is the complete [project method figure](https://aim-uofa.github.io/StreamingSwap/assets/method.png), proportionally resized without cropping.
+
+These additions preserve existing papers, category order, and the News section.
 
 Preview locally with `python3 -m http.server 8765 --bind 127.0.0.1`, then open `http://127.0.0.1:8765/` and select **Research**. No build step is required.
 
@@ -28,3 +35,5 @@ Update the static entries in `#experience` when roles or dates change. Keep inst
 ## Profile
 
 The portrait in the original right-hand profile slot uses `images/profile-portrait-hd.jpg`, a 1031-by-1031 center crop of the author's supplied illustration screenshot. On October 5, 2026, GPT Image 2 removed the screenshot's circular crop guide, dimmed outer overlay, and top gray strip using the author's supplied API. This is an AI-repaired image, not a recovered original. The display size and rounded corners remain unchanged. The earlier 200-by-200 LinkedIn thumbnail is retained as `images/linkedin-portrait.jpg`. Keep profile images local rather than relying on expiring LinkedIn image URLs. Experience links Jiangmiao Pang to his personal homepage and lists Yuliang Liu and Xiang Bai as undergraduate advisors.
+
+The Formal Bio uses the complete official Shanghai AI Laboratory mark (symbol plus Chinese and English wordmarks) via `images/institutions/shanghai-ai-full.png`. Keep it proportional at 2.75em wide, with small HTML fallback dimensions. The separate Experience logo and earlier symbol asset are retained.
