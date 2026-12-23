@@ -1,17 +1,12 @@
 This is the code for [Andy Zeng](https://andyzeng.github.io/)'s academic website. Notably, this uses [Isotope](https://isotope.metafizzy.co/) to create subpages, so you can get fancy with "sort by category" features if you want to. You can customize the `data-filter` and `data-category` fields, as well as Isotope parameters in the JS code at the bottom of `index.html`. Feel free to download this for your own personal use. Remember to delete the analytics tags at the top of `index.html` that you do not want on your own website. I'd appreciate a link back to my website. Inspired by [Jon's website](https://jonbarron.info/).
 
-## Research categories
+## Research
 
-The Research section groups publications by their primary contribution, with each paper appearing once:
+The Research tab has two views. **First-Author Highlights** defaults to PerturBot (ICLR 2027) and StaMo (CVPR 2026). **Recent Papers** lists the ten newest papers regardless of author position, using the conference date for accepted papers and first submission date for preprints. PerturBot appears in both views through one HTML entry.
 
-- **Embodied AI:** robot learning, manipulation, VLA policies, and affordance grounding.
-- **Foundation Model:** vision-language reasoning and multimodal evaluation; earlier recognition, compositional learning, and document-understanding papers are included here.
-- **Generative Models & World Models:** image/video generation, diffusion-based perception, and world modeling.
-- **Reinforcement Learning:** reinforcement-learning post-training, including multimodal reasoning and VLA fine-tuning.
+Entries are static HTML in `index.html`. Use one `.publication-entry` per paper with a unique `id`, its research area class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Add `research-featured` for the two highlights and `research-recent` for the latest ten. Keep recent entries in reverse chronological order and remove the oldest from that view when adding a new paper. Keep a featured entry even if it ages out of the recent list.
 
-The December 17, 2026 catalog includes 40 publications, checked against the author's Google Scholar profile and primary sources. Publication venues follow the profile and confirmed acceptances; paper metadata and links are checked against arXiv, OpenReview, official proceedings, or project pages. PerturBot ([2610.04616](https://arxiv.org/abs/2610.04616)) and Phys-WorldBench ([OpenReview](https://openreview.net/forum?id=U8EfcFJzKX)) are listed as International Conference on Learning Representations (ICLR) 2027 upon acceptance.
-
-Entries remain static HTML in `index.html`. To add a paper, copy a `.publication-entry` into the appropriate group, give it a unique `id`, one `research-*` class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Within each group, Mingyu Liu's first/co-first-author papers come first; other papers follow in ascending order of his position in the complete author list. Within the first/co-first group or the same author position, use publication year and date, newest first. VideoAfford marks Hanqing Wang and Mingyu Liu as equal contributors, as confirmed by the author.
+The December 17 catalog is preserved in commit `7ed400c`. [SnookerBench](https://arxiv.org/abs/2612.28594) adds a December 2026 preprint with Mingyu Liu as seventh author. Its thumbnail is the [official project’s trajectory image](https://snookerai.github.io/snookerbench/assets/data-routes.jpg).
 
 Each entry displays **Webpage · Code · PDF**. Preserve verified project/code URLs; when either is unavailable, point that label to the paper's PDF and mark the fallback in its tooltip and `data-link-fallback` attribute. PerturBot's title and thumbnail open its arXiv abstract; Webpage falls back to the public paper PDF, Code opens the repository, and PDF links directly to arXiv. Do not invent a URL or publish a private draft as a substitute. Use local thumbnails with intrinsic `width`, `height`, and descriptive `alt` text. Category counts are computed from entries; section and category selections are remembered separately when browser storage is available.
 

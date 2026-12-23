@@ -94,11 +94,11 @@
       </div>
 
       <div id="research-controls" hidden>
-        <div id="research-filters" role="group" aria-label="Filter publications by research area">
-          <button type="button" class="research-filter is-checked" data-research-filter="all" aria-pressed="true">All <span class="research-count">4</span></button>
-          <button type="button" class="research-filter" data-research-filter="robotics" aria-pressed="false">Embodied AI <span class="research-count">4</span></button>
+        <div id="research-filters" role="group" aria-label="Publication lists">
+          <button type="button" class="research-filter is-checked" data-research-filter="featured" aria-pressed="true">First-Author Highlights <span class="research-count">2</span></button>
+          <button type="button" class="research-filter" data-research-filter="recent" aria-pressed="false">Recent Papers <span class="research-count">10</span></button>
         </div>
-        <p class="research-summary"><span id="research-result-count" aria-live="polite">4 publications</span> &middot; <a href="https://scholar.google.com/citations?user=1b_peoQAAAAJ&amp;hl=en">Google Scholar</a></p>
+        <p class="research-summary"><span id="research-result-count" aria-live="polite">2 publications</span> &middot; <a href="https://scholar.google.com/citations?user=1b_peoQAAAAJ&amp;hl=en">Full list on Google Scholar</a></p>
       </div>
 
       <div class="grid">
@@ -257,12 +257,7 @@
 
         <!-- Publications -->
 
-        <div class="list-item publication publication-heading research-robotics" data-category="publication">
-          <h2>Embodied AI</h2>
-          <p>Robot learning, manipulation, VLA policies, and affordance grounding.</p>
-        </div>
-
-        <div id="perturbot" class="list-item publication publication-entry research-robotics" data-category="publication" data-year="2027" data-author-position="1" data-lead-author="true">
+        <div id="perturbot" class="list-item publication publication-entry research-featured research-recent research-robotics" data-category="publication" data-year="2027" data-author-position="1" data-lead-author="true">
           <a href="https://arxiv.org/abs/2610.04616" class="thumbnail">
             <img src="images/perturbot.png" width="720" height="436" alt="PerturBot: Breaking Shortcut Priors in Vision-Language-Action Models with Perturbative Training — paper illustration" />
           </a>
@@ -276,45 +271,143 @@
           </div>
         </div>
 
-        <div id="stair" class="list-item publication publication-entry research-robotics" data-category="publication" data-year="2026" data-author-position="1" data-lead-author="true">
-          <a href="https://arxiv.org/abs/2606.15587" class="thumbnail">
-            <img src="images/stair.png" width="720" height="224" alt="Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments — paper illustration" />
-          </a>
-          <div class="project-description">
-            <h3><a href="https://arxiv.org/abs/2606.15587">Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments</a></h3>
-            <p>
-              <b>Mingyu Liu</b>, Zeju Li, Jiuhe Shu, Hanqing Wang, Yuhao Chao, Hao Chen, Chunhua Shen<br>
-                <i>Conference on Robot Learning (CoRL) 2026</i><br>
-                <span class="publication-links"><a href="https://arxiv.org/pdf/2606.15587" data-link-fallback="pdf" title="Webpage link pending; opens the paper PDF">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/aim-uofa/STAIR">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2606.15587">PDF</a></span>
-            </p>
-          </div>
-        </div>
-
-        <div id="stamo" class="list-item publication publication-entry research-robotics" data-category="publication" data-year="2026" data-author-position="1" data-lead-author="true">
+        <div id="stamo" class="list-item publication publication-entry research-featured research-robotics" data-category="publication" data-year="2026" data-author-position="1" data-lead-author="true">
           <a href="https://aim-uofa.github.io/StaMo/" class="thumbnail">
             <img src="images/stamo.png" width="1596" height="1284" alt="StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation — paper illustration" />
           </a>
           <div class="project-description">
             <h3><a href="https://aim-uofa.github.io/StaMo/">StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation</a></h3>
             <p>
-              <b>Mingyu Liu</b>, Jiuhe Shu, Hui Chen, Zeju Li, Canyu Zhao, Jiange yang, Shenyuan Gao, Hao Chen, Chunhua Shen<br>
+              <b>Mingyu Liu</b>, Jiuhe Shu, Hui Chen, Zeju Li, Canyu Zhao, Jiange Yang, Shenyuan Gao, Hao Chen, Chunhua Shen<br>
                 <i>Conference on Computer Vision and Pattern Recognition (CVPR) 2026</i><br>
-                <span class="publication-honor"><i>★ Highlight Presentation(3.1% in all submission) ★</i></span><br>
+                <span class="publication-honor"><i>★ CVPR Highlight</i></span><br>
                 <span class="publication-links"><a href="https://aim-uofa.github.io/StaMo/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/aim-uofa/StaMo">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2510.05057">PDF</a></span>
             </p>
           </div>
         </div>
 
-        <div id="gae" class="list-item publication publication-entry research-robotics" data-category="publication" data-year="2026" data-author-position="1" data-lead-author="true">
-          <a href="https://arxiv.org/abs/2510.03896" class="thumbnail">
-            <img src="images/gae.png" width="720" height="643" alt="GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert — paper illustration" />
+        <div id="phys-worldbench" class="list-item publication publication-entry research-recent research-generative" data-category="publication" data-year="2027" data-author-position="4" data-lead-author="true">
+          <a href="https://phys-worldbench.vercel.app/" class="thumbnail">
+            <img src="images/phys-worldbench.webp" width="1200" height="424" alt="Phys-WorldBench: A Unified Benchmark for Evaluating Embodied World Models from Passive Prediction to Active Intervention — three-level evaluation overview" />
           </a>
           <div class="project-description">
-            <h3><a href="https://arxiv.org/abs/2510.03896">GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert</a></h3>
+            <h3><a href="https://phys-worldbench.vercel.app/">Phys-WorldBench: A Unified Benchmark for Evaluating Embodied World Models from Passive Prediction to Active Intervention</a></h3>
             <p>
-              <b>Mingyu Liu</b>, Zheng Huang, Xiaoyi Lin, Muzhi Zhu, Canyu Zhao, Yating Wang, Haoyi Zhu, Hao Chen, Chunhua Shen<br>
-                <i>International Conference on Machine Learning (ICML) 2026</i><br>
-                <span class="publication-links"><a href="https://arxiv.org/pdf/2510.03896" data-link-fallback="pdf" title="Webpage link pending; opens the paper PDF">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2510.03896" data-link-fallback="pdf" title="Code link pending; opens the paper PDF">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2510.03896">PDF</a></span>
+              <span title="Mengfei Du, Siyuan Wang, Siyuan Ma, Mingyu Liu, Cheng Ye, Siyuan Zhou, Xiaojie Zhang, Zhihao Fan, Hao Chen, Chunhua Shen, Yandong Wen, Weiyang Liu, Shanghang Zhang, Sirui Han">Mengfei Du, Siyuan Wang, Siyuan Ma, <b>Mingyu Liu</b>, Cheng Ye, Siyuan Zhou, Xiaojie Zhang, Zhihao Fan, Hao Chen, Chunhua Shen, Yandong Wen, Weiyang Liu, Shanghang Zhang, Sirui Han</span><br>
+                <i>International Conference on Learning Representations (ICLR) 2027</i><br>
+                <span class="publication-links"><a href="https://phys-worldbench.vercel.app/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/SiyuanMaCS/AtomicBench-Evaluation">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://openreview.net/forum?id=U8EfcFJzKX">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="snookerbench" class="list-item publication publication-entry research-recent research-vlm" data-category="publication" data-year="2026" data-author-position="7" data-lead-author="false">
+          <a href="https://snookerai.github.io/snookerbench/" class="thumbnail">
+            <img src="images/snookerbench.webp" width="664" height="350" alt="SnookerBench reference ball trajectories on a snooker table" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://snookerai.github.io/snookerbench/">SnookerBench: From Visual Perception to Physical Prediction</a></h3>
+            <p>
+              Zongze Du, Tianhua Gong, Jiuhe Shu, Hao Zhong, Haokai Zhang, Yu Bo, <b>Mingyu Liu</b>, Ke Liu, Hao Chen, Chunhua Shen<br>
+                <i>arXiv preprint, December 2026</i><br>
+                <span class="publication-links"><a href="https://snookerai.github.io/snookerbench/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/snookerai/snookerbench">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2612.28594">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="jit-world" class="list-item publication publication-entry research-recent research-generative" data-category="publication" data-year="2026" data-author-position="7" data-lead-author="false">
+          <a href="https://volcverse.github.io/JiT-World/" class="thumbnail">
+            <img src="images/jit-world.webp" width="1200" height="457" alt="Just-in-Time Worlds: An Agentic World Model That Grows Where You Go — JiT-World overview" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://volcverse.github.io/JiT-World/">Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</a></h3>
+            <p>
+              <span title="Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen">Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, <b>Mingyu Liu</b>, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen</span><br>
+                <i>arXiv preprint, December 2026</i><br>
+                <span class="publication-links"><a href="https://volcverse.github.io/JiT-World/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/TencentARC/JiT-World">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2612.22951">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="omnijigsaw" class="list-item publication publication-entry research-recent research-rl" data-category="publication" data-year="2026" data-author-position="4" data-lead-author="false">
+          <a href="https://aim-uofa.github.io/OmniJigsaw/" class="thumbnail">
+            <img src="images/omnijigsaw.webp" width="720" height="255" alt="OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering — paper illustration" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://aim-uofa.github.io/OmniJigsaw/">OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering</a></h3>
+            <p>
+              <span title="Yiduo Jia, Muzhi Zhu, Hao Zhong, Mingyu Liu, Yuling Xi, Hao Chen, Bin Qin, Yongjie Yang, Zhenbo Luo, Chunhua Shen">Yiduo Jia, Muzhi Zhu, Hao Zhong, <b>Mingyu Liu</b>, Yuling Xi, Hao Chen, Bin Qin, Yongjie Yang, Zhenbo Luo, Chunhua Shen</span><br>
+                <i>Conference on Neural Information Processing Systems (NeurIPS) 2026</i><br>
+                <span class="publication-links"><a href="https://aim-uofa.github.io/OmniJigsaw/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/aim-uofa/OmniJigsaw">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2604.08209">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="videoafford" class="list-item publication publication-entry research-recent research-robotics" data-category="publication" data-year="2026" data-author-position="2" data-lead-author="true">
+          <a href="https://arxiv.org/abs/2602.09638" class="thumbnail">
+            <img src="images/videoafford.webp" width="720" height="160" alt="VideoAfford: Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model — paper illustration" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://arxiv.org/abs/2602.09638">VideoAfford: Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model</a></h3>
+            <p>
+              <span title="Hanqing Wang, Mingyu Liu, Xiaoyu Chen, Chengwei MA, Yiming Zhong, Wenti Yin, Yuhao Liu, Zhiqing Cui, Jiahao Yuan, Lu Dai, Zhiyuan Ma, Hui Xiong">Hanqing Wang, <b>Mingyu Liu</b>, Xiaoyu Chen, Chengwei MA, Yiming Zhong, Wenti Yin, Yuhao Liu, Zhiqing Cui, Jiahao Yuan, Lu Dai, Zhiyuan Ma, Hui Xiong</span><br>
+                <i>Conference on Neural Information Processing Systems (NeurIPS) 2026</i><br>
+                <span class="publication-links"><a href="https://arxiv.org/pdf/2602.09638" data-link-fallback="pdf" title="Webpage link pending; opens the paper PDF">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2602.09638" data-link-fallback="pdf" title="Code link pending; opens the paper PDF">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2602.09638">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="notvla" class="list-item publication publication-entry research-recent research-robotics" data-category="publication" data-year="2026" data-author-position="2" data-lead-author="true">
+          <a href="https://arxiv.org/abs/2510.03895" class="thumbnail">
+            <img src="images/notvla.png" width="720" height="236" alt="NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces — paper illustration" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://arxiv.org/abs/2510.03895">NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces</a></h3>
+            <p>
+              Zheng Huang, <b>Mingyu Liu</b>, Xiaoyi Lin, Muzhi Zhu, Canyu Zhao, Zongze Du, Ye Lin, Xiaoman Li, Yiduo Jia, Hao Zhong, Hao Chen, Chunhua Shen<br>
+                <i>Conference on Neural Information Processing Systems (NeurIPS) 2026</i><br>
+                <span class="publication-links"><a href="https://arxiv.org/pdf/2510.03895" data-link-fallback="pdf" title="Webpage link pending; opens the paper PDF">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2510.03895" data-link-fallback="pdf" title="Code link pending; opens the paper PDF">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2510.03895">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="sharing-corrections" class="list-item publication publication-entry research-recent research-rl" data-category="publication" data-year="2026" data-author-position="3" data-lead-author="true">
+          <a href="https://huang2202.github.io/sharing-corrections/" class="thumbnail">
+            <img src="images/sharing-corrections.webp" width="825" height="426" alt="Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies — paper illustration" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://huang2202.github.io/sharing-corrections/">Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies</a></h3>
+            <p>
+              Guangyu Huang, Ye Lin, <b>Mingyu Liu</b>, Yue Hu, Haokai Zhang, Jinze Lu, Hengyu Zhao, Liyang Li, Jing Liu, Hao Chen, Chunhua Shen<br>
+                <i>arXiv preprint, November 2026</i><br>
+                <span class="publication-links"><a href="https://huang2202.github.io/sharing-corrections/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2611.38517" data-link-fallback="pdf" title="Code link pending; opens the paper PDF">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2611.38517">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="worldreforge" class="list-item publication publication-entry research-recent research-generative" data-category="publication" data-year="2026" data-author-position="2" data-lead-author="true">
+          <a href="https://aim-uofa.github.io/WorldReforge/" class="thumbnail">
+            <img src="images/worldreforge.webp" width="1200" height="501" alt="Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures — WorldReforge overview" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://aim-uofa.github.io/WorldReforge/">Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures</a></h3>
+            <p>
+              Zhiyue Zhao, <b>Mingyu Liu</b>, Bolin Zhang, Liyang Li, Guangyu Huang, Canyu Zhao, Jinchuan Shi, Haokai Zhang, Hao Chen, Chunhua Shen<br>
+                <i>arXiv preprint, November 2026</i><br>
+                <span class="publication-links"><a href="https://aim-uofa.github.io/WorldReforge/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/aim-uofa/worldreforge">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2611.33925">PDF</a></span>
+            </p>
+          </div>
+        </div>
+
+        <div id="roboharness-rl" class="list-item publication publication-entry research-recent research-rl" data-category="publication" data-year="2026" data-author-position="2" data-lead-author="true">
+          <a href="https://aim-uofa.github.io/RoboHarness-RL/" class="thumbnail">
+            <img src="images/roboharness-rl.webp" width="1200" height="432" alt="RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation — framework overview" />
+          </a>
+          <div class="project-description">
+            <h3><a href="https://aim-uofa.github.io/RoboHarness-RL/">RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</a></h3>
+            <p>
+              Liyang Li, <b>Mingyu Liu</b>, Xiaoman Li, Zhiyue Zhao, Jin-Chuan Shi, Canyu Zhao, Haokai Zhang, Jinyuan Tian, Linhao Zhong, Hao Chen, Chunhua Shen<br>
+                <i>arXiv preprint, November 2026</i><br>
+                <span class="publication-links"><a href="https://aim-uofa.github.io/RoboHarness-RL/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://github.com/aim-uofa/RoboHarness-RL">Code</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="https://arxiv.org/pdf/2611.32016">PDF</a></span>
             </p>
           </div>
         </div>
@@ -513,7 +606,10 @@
       });
 
       var activeSection = read_filter_preference('filterValue', '.highlight');
-      var activeResearchArea = read_filter_preference('researchFilter', 'all');
+      var researchView = read_filter_preference('researchFilter', 'featured');
+      if (!['featured', 'recent'].includes(researchView)) {
+        researchView = 'featured';
+      }
 
       $('#filters').on( 'click', 'button', function() {
         activeSection = $( this ).attr('data-filter');
@@ -522,8 +618,8 @@
       });
 
       $('#research-filters').on( 'click', 'button', function() {
-        activeResearchArea = $( this ).attr('data-research-filter');
-        save_filter_preference('researchFilter', activeResearchArea);
+        researchView = this.dataset.researchFilter;
+        save_filter_preference('researchFilter', researchView);
         update_isotope();
       });
 
@@ -547,14 +643,10 @@
         if (!['.highlight', '.publication', '.experience', '.misc'].includes(activeSection)) {
           activeSection = '.highlight';
         }
-        if (!['all', 'robotics', 'vlm', 'generative', 'rl'].includes(activeResearchArea)) {
-          activeResearchArea = 'all';
-        }
 
         document.getElementById('research-controls').hidden = activeSection !== '.publication';
-        var researchSelector = activeResearchArea === 'all' ? '.publication' : '.publication.research-' + activeResearchArea;
+        var researchSelector = '.publication-entry.research-' + researchView;
         $grid.isotope({ filter: activeSection === '.publication' ? researchSelector : activeSection });
-        document.getElementById('research-result-count').textContent = document.querySelectorAll(researchSelector + '.publication-entry').length + ' publications';
 
         for (var sectionButton of document.querySelectorAll('#filters button')) {
           var sectionSelected = sectionButton.getAttribute('data-filter') === activeSection;
@@ -562,12 +654,15 @@
           sectionButton.setAttribute('aria-pressed', String(sectionSelected));
         }
         for (var researchButton of document.querySelectorAll('#research-filters button')) {
-          var buttonArea = researchButton.getAttribute('data-research-filter');
-          var areaSelected = buttonArea === activeResearchArea;
-          var countSelector = buttonArea === 'all' ? '.publication-entry' : '.publication-entry.research-' + buttonArea;
-          researchButton.querySelector('.research-count').textContent = document.querySelectorAll(countSelector).length;
-          researchButton.classList.toggle('is-checked', areaSelected);
-          researchButton.setAttribute('aria-pressed', String(areaSelected));
+          var view = researchButton.dataset.researchFilter;
+          var selected = view === researchView;
+          var count = document.querySelectorAll('.publication-entry.research-' + view).length;
+          researchButton.querySelector('.research-count').textContent = count;
+          researchButton.classList.toggle('is-checked', selected);
+          researchButton.setAttribute('aria-pressed', String(selected));
+          if (selected) {
+            document.getElementById('research-result-count').textContent = count + ' publications';
+          }
         }
       }
 
