@@ -2,11 +2,11 @@ This is the code for [Andy Zeng](https://andyzeng.github.io/)'s academic website
 
 ## Research
 
-The Research tab has two views. **First-Author Highlights** defaults to PerturBot (ICLR 2027) and StaMo (CVPR 2026). **Recent Papers** lists the ten newest papers regardless of author position, using the conference date for accepted papers and first submission date for preprints. PerturBot appears in both views through one HTML entry.
+The Research tab has two views. **First-Author Highlights** defaults to PerturBot (ICLR 2027) and StaMo (CVPR 2026). **Recent Papers** lists the ten most recent accepted papers regardless of author position, ordered by conference date. Exclude preprint-only papers and technical reports. PerturBot appears in both views through one HTML entry.
 
 Entries are static HTML in `index.html`. Use one `.publication-entry` per paper with a unique `id`, its research area class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Add `research-featured` for the two highlights and `research-recent` for the latest ten. Keep recent entries in reverse chronological order and remove the oldest from that view when adding a new paper. Keep a featured entry even if it ages out of the recent list.
 
-The December 17 catalog is preserved in commit `7ed400c`. [SnookerBench](https://arxiv.org/abs/2612.28594) adds a December 2026 preprint with Mingyu Liu as seventh author. Its thumbnail is the [official project’s trajectory image](https://snookerai.github.io/snookerbench/assets/data-routes.jpg).
+The December 17 catalog is preserved in commit `7ed400c`. The earlier list including preprints is preserved in `924b9e4`.
 
 Each entry displays **Webpage · Code · PDF**. Preserve verified project/code URLs; when either is unavailable, point that label to the paper's PDF and mark the fallback in its tooltip and `data-link-fallback` attribute. PerturBot's title and thumbnail open its arXiv abstract; Webpage falls back to the public paper PDF, Code opens the repository, and PDF links directly to arXiv. Do not invent a URL or publish a private draft as a substitute. Use local thumbnails with intrinsic `width`, `height`, and descriptive `alt` text. Category counts are computed from entries; section and category selections are remembered separately when browser storage is available.
 
