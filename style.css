@@ -91,6 +91,10 @@ h1 {
   padding-top: 6em;
 }
 
+#intro-text {
+  width: 40em;
+}
+
 #intro-text .bio-institution-logo {
   display: inline-block;
   width: 1.1em;
