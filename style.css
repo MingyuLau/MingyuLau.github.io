@@ -245,21 +245,6 @@ h2 {
 }
 
 /**************************************************/
-/* Buttons for showing more or less highlights. */
-
-.toggle-button {
-  margin-top: 2em;
-}
-
-.toggle-button a {
-  color: #a0a8b0;
-}
-
-.toggle-button a:hover {
-  color: rgb(20, 110, 190);
-}
-
-/**************************************************/
 /* Publication details (thumbnail media, title, and description). */
 
 .thumbnail {
@@ -464,31 +449,11 @@ h3 a:hover {
   font-weight: 600;
 }
 
-.list-item.highlight,
 .honor-entry,
 #academic-service .service-list {
   font-size: 0.95em;
   line-height: 1.85;
   color: #505e70;
-}
-
-#main-highlights .list-item.highlight {
-  margin-top: 0;
-  padding: 0.15em 0;
-}
-
-.list-item.highlight.description {
-  color: #788496;
-  margin-bottom: 0.7em;
-}
-
-#main-highlights b {
-  color: #273548;
-  font-weight: 600;
-}
-
-#main-highlights .news-date {
-  color: #788496;
 }
 
 .honor-entry {
