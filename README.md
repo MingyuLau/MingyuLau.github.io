@@ -29,14 +29,10 @@ Preview locally with `python3 -m http.server 8765 --bind 127.0.0.1`, then open `
 
 ## Experience
 
-The **Experience** tab uses a single-column list with local institution logos, grouped into Internship and Education. It includes ByteDance Seed, Shanghai AI Laboratory, Shanghai Jiao Tong University / MVIG, Zhejiang University, and HUST. ByteDance lists the Multimodal Interaction and World Model team; Shanghai AI Laboratory lists Tong He and Jiangmiao Pang. HUST shows education only, and the NTU visit is omitted from this tab. No missing start/end dates or additional positions are inferred.
-
-The five displayed date ranges are taken from the supplied CV: ByteDance Nov. 2025–Present, Shanghai AI Laboratory Dec. 2024–Oct. 2025, SJTU Dec. 2022–Nov. 2023, Zhejiang Sep. 2024–Present, and HUST Sep. 2020–Jun. 2024. The CV itself is not included in the website. SJTU uses a blue display variant of the existing emblem; the original red asset is retained.
+The **Experience** tab lists education only: Zhejiang University (Sep. 2024–Present) and Huazhong University of Science and Technology (Sep. 2020–Jun. 2024). The dates come from the supplied CV, which is not included in the website.
 
 Update the static entries in `#experience` when roles or dates change. Keep institution logos proportional and local; asset sources are recorded in `images/institutions/README.md`. The tab shares the existing navigation persistence without changing the Research filters or paper order.
 
 ## Profile
 
-The portrait in the original right-hand profile slot uses `images/profile-portrait-hd.jpg`, a 1031-by-1031 center crop of the author's supplied illustration screenshot. On October 5, 2026, GPT Image 2 removed the screenshot's circular crop guide, dimmed outer overlay, and top gray strip using the author's supplied API. This is an AI-repaired image, not a recovered original. The display size and rounded corners remain unchanged. The earlier 200-by-200 LinkedIn thumbnail is retained as `images/linkedin-portrait.jpg`. Keep profile images local rather than relying on expiring LinkedIn image URLs. Experience links Jiangmiao Pang to his personal homepage and lists Yuliang Liu and Xiang Bai as undergraduate advisors.
-
-The Formal Bio uses the complete official Shanghai AI Laboratory mark (symbol plus Chinese and English wordmarks) via `images/institutions/shanghai-ai-full.png`. Keep its height equal to the surrounding font size (`1em`, normally 16px) with proportional automatic width and 28 × 16 HTML fallback dimensions. The separate Experience logo and earlier symbol asset are retained.
+The portrait in the original right-hand profile slot uses `images/profile-portrait-hd.jpg`, a 1031-by-1031 center crop of the author's supplied illustration screenshot. On October 5, 2026, GPT Image 2 removed the screenshot's circular crop guide, dimmed outer overlay, and top gray strip using the author's supplied API. This is an AI-repaired image, not a recovered original. The display size and rounded corners remain unchanged. The earlier 200-by-200 LinkedIn thumbnail is retained as `images/linkedin-portrait.jpg`. Keep profile images local rather than relying on expiring LinkedIn image URLs. Experience lists Yuliang Liu and Xiang Bai as undergraduate advisors.
