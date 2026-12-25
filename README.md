@@ -2,9 +2,9 @@ This is the code for [Andy Zeng](https://andyzeng.github.io/)'s academic website
 
 ## Research
 
-The Research tab has two views. **First-Author Highlights** defaults to PerturBot (ICLR 2027) and StaMo (CVPR 2026). **Recent Papers** lists the ten most recent accepted papers regardless of author position, ordered by conference date. Exclude preprint-only papers and technical reports. PerturBot appears in both views through one HTML entry.
+The Research tab has two views. **First-Author Highlights** defaults to PerturBot (ICLR 2027) and StaMo (CVPR 2026). **Recent Papers** lists the three most recent accepted papers regardless of author position, ordered by conference date. Exclude preprint-only papers and technical reports. PerturBot appears in both views through one HTML entry.
 
-Entries are static HTML in `index.html`. Use one `.publication-entry` per paper with a unique `id`, its research area class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Add `research-featured` for the two highlights and `research-recent` for the latest ten. Keep recent entries in reverse chronological order and remove the oldest from that view when adding a new paper. Keep a featured entry even if it ages out of the recent list.
+Entries are static HTML in `index.html`. Use one `.publication-entry` per paper with a unique `id`, its research area class, `data-category="publication"`, `data-year`, `data-author-position`, and `data-lead-author`. Add `research-featured` for the two highlights and `research-recent` for the latest three. Keep recent entries in reverse chronological order and remove `research-recent` from the oldest entry when adding a new paper. Keep a featured entry even if it ages out of the recent list.
 
 The December 17 catalog is preserved in commit `7ed400c`. The earlier list including preprints is preserved in `924b9e4`.
 
